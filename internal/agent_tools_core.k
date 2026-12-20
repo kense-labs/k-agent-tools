@@ -1,4 +1,4 @@
-namespace core;
+namespace agent_tools_core;
 
 import std;
 

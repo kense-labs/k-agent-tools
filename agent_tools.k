@@ -1,7 +1,7 @@
 namespace agent_tools;
 
 import std;
-import .internal.core;
+import .internal.agent_tools_core;
 
 struct ArgVerdict {
     ok:           bool = false,
@@ -25,7 +25,7 @@ fn validate_args(provided_mask: i64, required_mask: i64, allowed_mask: i64, val:
     if (provided_mask & required_mask) != required_mask {
         return ArgVerdict { ok: false, rc: 2, missing_mask: required_mask & (~provided_mask), .. };
     }
-    if core::has_unknown(provided_mask, allowed_mask) {
+    if agent_tools_core::has_unknown(provided_mask, allowed_mask) {
         return ArgVerdict { ok: false, rc: 3, unknown_mask: provided_mask & (~allowed_mask), .. };
     }
     if val < lo || val > hi {
