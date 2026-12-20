@@ -1,0 +1,8 @@
+{
+  "scope": "工具参数位掩码契约校验器，校验必选参数齐全、禁止未声明未知参数并验证数值参数闭区间约束。",
+  "domain": "传入参数掩码、必选掩码、允许掩码与数值范围共 24 组状态。",
+  "mutant": [
+    "    if (provided_mask & required_mask) != required_mask {",
+    "    if (provided_mask & required_mask) == 0 && required_mask != 0 {"
+  ]
+}
