@@ -1,6 +1,6 @@
 # k-agent-tools
 
-K1768 · 工具参数契约 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1768 · 工具参数契约 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 工具参数位掩码契约校验器，校验必选参数齐全、禁止未声明未知参数并验证数值参数闭区间约束。
 
@@ -11,7 +11,7 @@ K1768 · 工具参数契约 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import agent_tools;`：
 
 ```sh
-k add kense-labs/k-agent-tools --version "^0.1.0"
+k add kense-labs/k-agent-tools --version "^0.1.1"
 k lock
 k audit
 ```
