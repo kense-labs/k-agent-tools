@@ -10,7 +10,7 @@ struct ArgVerdict {
     unknown_mask: i64  = 0,
 }
 
-fn tools_diagnostic(rc: i64) -> const u8[:] {
+inline fn tools_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid schema (required not subset of allowed)"; }
     if rc == 2 { return "missing required tool arguments"; }
@@ -18,7 +18,7 @@ fn tools_diagnostic(rc: i64) -> const u8[:] {
     return "numeric argument out of range";
 }
 
-fn validate_args(provided_mask: i64, required_mask: i64, allowed_mask: i64, val: i64, lo: i64, hi: i64) -> ArgVerdict {
+inline fn validate_args(provided_mask: i64, required_mask: i64, allowed_mask: i64, val: i64, lo: i64, hi: i64) -> ArgVerdict {
     if (required_mask & (~allowed_mask)) != 0 || lo > hi {
         return ArgVerdict { ok: false, rc: 1, .. };
     }

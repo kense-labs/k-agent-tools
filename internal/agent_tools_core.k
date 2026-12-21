@@ -2,6 +2,6 @@ namespace agent_tools_core;
 
 import std;
 
-fn has_unknown(provided: i64, allowed: i64) -> bool {
+inline fn has_unknown(provided: i64, allowed: i64) -> bool {
     return (provided & (~allowed)) != 0;
 }
